@@ -1,0 +1,92 @@
+FISITAAP KIOSCO · ANDROID 1.0.0
+Para Android 8.0 o posterior, con Android System WebView actualizado.
+En equipos antiguos, abre Play Store y actualiza Android System WebView
+y Google Chrome antes de instalar.
+
+INSTALAR
+1. Descarga FISITAAP-Kiosco-Android-1.0.0.apk en la tablet o celular.
+2. Toca el archivo y pulsa Instalar.
+3. Si Android lo pide, permite instalar desde el navegador que usaste.
+4. Abre FISITAAP Kiosco.
+
+CONFIGURAR UNA VEZ
+1. Pega el enlace público del catálogo de tu tienda.
+   Ejemplo: https://fisitaap.com/mi-tienda
+   Usa la página que compartes con clientes; no la dirección del panel.
+2. Elige un PIN de 4 a 8 números y repítelo.
+3. Escribe el nombre del equipo, por ejemplo Kiosco 1.
+4. Pulsa Conectar con mi tienda.
+5. Si aparece una lista, elige la sucursal que atenderá esos pedidos.
+6. Revisa que aparezca el nombre correcto y pulsa Usar esta tienda.
+
+Listo. Cuando vuelvas a abrirla entrará directamente al kiosco.
+No se pide usuario ni contraseña del ERP.
+El PIN es únicamente para cambiar los ajustes del equipo.
+
+QUÉ DEBE ESTAR ACTIVO EN EL ERP
+- La página de la tienda debe estar publicada.
+- Los productos deben estar marcados para vender en línea.
+- La tienda debe aceptar Recoger.
+- Si usas pagos por sucursal, esa sucursal debe permitir Pagar al recibir.
+- La tienda debe estar abierta según su horario para enviar pedidos.
+- El catálogo debe permitir compra pública; no puede ser exclusivo de revendedoras.
+
+No hay que subir un actualizador a cPanel para usar esta APK con la API 4.91.
+
+PARA EL CLIENTE
+1. Elige Comer aquí o Para llevar.
+2. Agrega productos y completa sus opciones.
+3. Pulsa Revisar pedido.
+4. Escribe tu nombre y celular.
+5. Pulsa Enviar y pagar en caja.
+6. Muestra el número al cajero para pagar.
+
+Nombre y celular son datos del pedido que exige el ERP actual. No crean una
+cuenta ni son un inicio de sesión. Se limpian al empezar otro pedido.
+Esta versión NO cobra tarjetas en el dispositivo. El pago se hace en caja.
+
+DÓNDE APARECEN LOS PEDIDOS
+En la bandeja actual de Pedidos en línea / Pedidos web de la tienda y su caja
+configurada. La nota identifica KIOSCO, el nombre del equipo y si es para
+comer en el local o para llevar. Desde el sistema se acepta y comanda con
+las funciones y permisos actuales; la APK no prepara ni cobra por sí sola.
+
+CAMBIAR AJUSTES
+1. Toca los tres puntos de arriba.
+2. Escribe el PIN de configuración.
+3. Puedes cambiar la tienda o el PIN, recargar, importar un diseño o salir.
+Guarda tu PIN. No es la contraseña de un usuario del negocio.
+
+USAR EL DISEÑO DEL EDITOR DE KIOSCO
+1. En el editor UX, usa Archivo → Descargar diseño.
+2. Guarda ese archivo en el Android.
+3. En la APK: tres puntos → PIN → Importar diseño del editor.
+4. Elige el archivo de diseño.
+Se aplican logo, colores, textos, imagen y video. No se importan los
+productos ni pedidos de ejemplo: el catálogo sigue viniendo de tu tienda.
+
+MANTENER EL DISPOSITIVO EN EL KIOSCO
+La app abre a pantalla completa y mantiene la pantalla encendida.
+Para impedir salir con los botones de Android, usa los ajustes del kiosco
+→ Fijar pantalla en Android y acepta la confirmación del dispositivo.
+Android puede pedir activar antes la función Fijar pantalla en sus ajustes.
+No se instala como administrador del dispositivo ni necesita restaurarlo.
+
+SI FALLA INTERNET
+Para consultar y enviar se necesita conexión con el servidor de la tienda.
+Si falla antes de enviar, no se inventa un número ni un pedido.
+Si no se sabe si el envío llegó, aparece Comprobar pedido. Usa ese botón o
+pide ayuda en caja. La app comprueba el mismo envío para evitar duplicarlo.
+No repitas el pedido en otro equipo sin revisar primero la bandeja.
+
+IMPRESIÓN
+Imprimir número abre el servicio de impresión de Android. Necesita una
+impresora compatible configurada en ese dispositivo. No instala controladores
+ni configura por sí solo una impresora térmica, Bluetooth o Windows.
+
+ALCANCE
+La APK se conecta por las APIs públicas de pedidos de la base 4.91.
+No abre administración, usuarios, caja, bancos, RRHH ni Hacienda.
+No usa usuarios, contraseñas, cookies o llaves de la cuenta del propietario.
+No modifica la instalación del ERP, el servidor ni los datos existentes.
+Solo al cliente pulsar Enviar se crea su pedido real en la tienda configurada.
